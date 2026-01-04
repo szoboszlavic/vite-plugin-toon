@@ -1,0 +1,33 @@
+{
+	"name": "vite-plugin-toon",
+	"version": "1.0.0",
+	"description": "Vite plugin for importing .toon files",
+	"type": "module",
+	"main": "./src/index.js",
+	"exports": {
+		".": {
+			"import": "./src/index.js"
+		}
+	},
+	"files": [
+		"src"
+	],
+	"keywords": [
+		"vite",
+		"vite-plugin",
+		"toon",
+		"toon-format"
+	],
+	"author": "",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": ""
+	},
+	"peerDependencies": {
+		"vite": ">=4.0.0"
+	},
+	"dependencies": {
+		"@toon-format/toon": "^2.1.0"
+	}
+}
